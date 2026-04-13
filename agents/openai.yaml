@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex PPT Prompt"
+  short_description: "Apply the saved engineering PPT storytelling and layout rules."
+  default_prompt: "Use $codex-ppt-prompt to create a technical slide deck with strong visuals, concise story flow, and speaker notes."
